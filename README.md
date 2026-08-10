@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hello! My name is Joaquín Aqueveque
+
+I live in Santiago de Chile
